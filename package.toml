@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.CommandCodeGoat"
+runtime_id = "commandcode-goat"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "752f1f9bdb20083a941ada6e7db8593ab6e05fe33dea7ec9810496c978bd31c8"
+
+[files]
+"provider.toml" = "764425ce4207d8f3734d6fc475090f5f98624668a1a7d11030d69bc290bf2901"
+"plugin.wasm" = "7035f2ba8c2a2a967ce0b99f25f7cbb91651e8767df25be51280adefe9fb3668"
