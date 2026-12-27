@@ -2,7 +2,7 @@
 
 Command Code Provider API (api.commandcode.ai/provider/v1) with credit usage hook
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.CommandCodeGoat` on Linux x86-64. Desktop identifies this package as `commandcode-goat`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.CommandCodeGoat` on Linux x86-64. Desktop identifies this package as `commandcode-goat`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.

@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.CommandCodeGoat"
+id = "io.github.runnuo.CommandCodeGoat"
 name = "Command Code GOAT"
 summary = "Command Code Provider API (api.commandcode.ai/provider/v1) with credit usage hook"
-developer = "com.hihusky"
+developer = "io.github.runnuo"
